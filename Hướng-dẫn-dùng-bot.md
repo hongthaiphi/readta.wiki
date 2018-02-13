@@ -21,4 +21,4 @@
  Để có thể mua bán được, bạn thực hiện lệnh:
  `/key <api_key> <secret_key>` với key lấy từ [đây](https://www.binance.com/userCenter/createApi.html) 
 
- Sau đó copy chat_id và gửi cho admin để set lên VIP
+ Sau đó copy chat_id và gửi cho [https://t.me/thaiph](https://t.me/thaiph)  để set lên VIP
