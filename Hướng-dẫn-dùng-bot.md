@@ -1,3 +1,5 @@
+ link bot: [https://t.me/BaTraderBiMiBot](https://t.me/BaTraderBiMiBot) 
+
  Lệnh tra cứu giá: `/p bnb`
 
  Lệnh đặt cảnh báo: `/set alert bnbusdt > 8`
